@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fatiya Hanun Fadhila portfolio</title>
+  <meta name="claude:search" content="A one-page personal portfolio for a frontend developer, in soft serenity blue, rose quartz pink and white. Visitors see a self-typing code editor, live website screenshots that scroll inside browser and phone frames, an IEEE research paper, a work timeline, skills written as a TypeScript file and a terminal-style contact block. Like an animated developer resume site.">
+  <meta name="description" content="Frontend developer at PT Integral Data Prima (Ortax). I build responsive, multilingual websites with React, React Router, and TypeScript.">
+  <meta property="og:title" content="Fatiya Hanun Fadhila, Frontend Developer">
+  <meta property="og:description" content="Selected work, research, experience, and skills.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to selected work</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="aura" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+
+  <header class="top">
+    <div class="wrap bar">
+      <a class="mark" href="#home"><span>&lt;</span>hanun<span> /&gt;</span></a>
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="kicker"><span class="dot"></span>Frontend developer at Ortax, Jakarta</p>
+          <h1>Fatiya Hanun Fadhila</h1>
+          <p class="lead">I build <span class="rotor" id="rotor">responsive</span> websites for Indonesia's tax ecosystem, from design prototype to production.</p>
+          <div class="actions">
+            <a class="btn primary" href="#work">See my work</a>
+            <a class="btn ghost" data-link="cv" href="#" download hidden>Download CV</a>
+          </div>
+          <p class="stackline">React 19 · React Router 8 · TypeScript · Vite · Playwright</p>
+        </div>
+
+        <figure class="stage hero-stage" aria-label="ortax.org on desktop and mobile, with a code editor">
+          <div class="browser float">
+            <div class="chrome"><i></i><i></i><i></i><span>ortax.org</span></div>
+            <div class="shot"><img src="assets/work/ortax.jpg" alt="ortax.org homepage on desktop" width="1440" height="3600"></div>
+          </div>
+          <div class="phone float f2">
+            <div class="shot"><img src="assets/work/ortax-mobile.jpg" alt="ortax.org homepage on mobile" width="780" height="5200"></div>
+          </div>
+          <div class="editor float f3">
+            <div class="etab"><i></i><i></i><i></i><span>hanun.ts</span></div>
+            <pre id="code" aria-label="Code sample describing Fatiya: role Frontend Developer at Ortax, stack React 19, TypeScript, Vite"><code></code></pre>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- FIGURES -->
+    <section class="figures wrap rv" aria-label="At a glance">
+      <article class="fig">
+        <p class="fig-num"><b data-count="4">4</b><span>sites</span></p>
+        <p class="fig-cap">Production websites shipped at Ortax</p>
+        <div class="chips sites" id="site-chips"></div>
+        <a class="more" href="#work">See the projects <span>→</span></a>
+      </article>
+      <article class="fig">
+        <p class="fig-num"><b data-count="6">6</b><span>languages</span></p>
+        <p class="fig-cap">On the BS Advisory site, with Traditional Chinese made by OpenCC</p>
+        <p class="hello" id="hello" lang="id" aria-live="polite">Selamat datang</p>
+        <div class="chips langs" id="lang-chips"></div>
+        <a class="more" href="#p-1">See BS Advisory <span>→</span></a>
+      </article>
+      <article class="fig">
+        <p class="fig-num"><b data-count="1">1</b><span>paper</span></p>
+        <p class="fig-cap">International publication, IEEE TIME-E 2025</p>
+        <div class="eq" id="eq" aria-hidden="true"></div>
+        <a class="more" href="#research">Read about it <span>→</span></a>
+      </article>
+      <article class="fig">
+        <p class="fig-num"><b data-count="3.60" data-dec="2">3.60</b><span>/ 4.00</span></p>
+        <p class="fig-cap">GPA, D4 Applied Electrical Engineering, Politeknik Negeri Jakarta</p>
+        <div class="scale" aria-hidden="true">
+          <div class="track"><div class="fill"></div></div>
+          <div class="ticks"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span></div>
+        </div>
+        <a class="more" href="#experience">See education <span>→</span></a>
+      </article>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="band">
+      <div class="wrap">
+        <header class="head rv">
+          <p class="label">// selected work</p>
+          <h2>Websites I've shipped</h2>
+          <p>Four websites in the Ortax ecosystem, built with TypeScript, React 19, React Router 8, and Vite. Hover a screenshot to scroll the live page.</p>
+        </header>
+        <div id="projects" class="projects"></div>
+      </div>
+    </section>
+
+    <!-- RESEARCH -->
+    <section id="research" class="band soft">
+      <div class="wrap">
+        <header class="head rv">
+          <p class="label">// research</p>
+          <h2>International publication</h2>
+          <p>A paper from my thesis, presented at an international IEEE conference and published in IEEE Xplore.</p>
+        </header>
+        <article class="paper rv">
+          <div class="paper-meta">
+            <span class="pill">International publication</span>
+            <span class="pill soft">Conference paper</span>
+            <span>2025 IEEE TIME-E</span>
+          </div>
+          <h3>Design and Implementation of Satellite Downlink Signal Monitoring System Based on Software Defined Radio for Real-Time and Historical Analysis</h3>
+          <p class="authors">Shita Herfiah, Asri Wulandari, Viving Frendiana, <strong>Fatiya Hanun Fadhila</strong>, Agus Wagyana, Zulhelman</p>
+          <p class="venue">2025 IEEE International Conference on Technology, Informatics, Management, Engineering and Environment (TIME-E). Department of Electrical Engineering, Politeknik Negeri Jakarta.</p>
+          <svg class="trace" id="trace" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+            <defs><linearGradient id="tg" x1="0" x2="1"><stop offset="0" stop-color="#e79a9f"/><stop offset="1" stop-color="#6f88c4"/></linearGradient></defs>
+            <path id="trace-fill" class="trace-fill" d=""></path>
+            <path id="trace-line" class="trace-line" d=""></path>
+          </svg>
+          <div class="paper-links">
+            <a class="btn primary" href="https://ieeexplore.ieee.org/document/11512709" target="_blank" rel="noopener">Read on IEEE Xplore ↗</a>
+            <a class="btn ghost" href="https://ieeexplore.ieee.org/author/590135546973603" target="_blank" rel="noopener">Author profile</a>
+          </div>
+        </article>
+        <div class="cards" id="earlier"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="band">
+      <div class="wrap">
+        <header class="head rv">
+          <p class="label">// experience</p>
+          <h2>Where I've worked</h2>
+        </header>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="band soft">
+      <div class="wrap">
+        <header class="head rv">
+          <p class="label">// skills</p>
+          <h2>Tools I work with</h2>
+        </header>
+        <div class="skills-grid">
+          <div class="editor big rv">
+            <div class="etab"><i></i><i></i><i></i><span>skills.ts</span></div>
+            <pre id="skills-code"></pre>
+          </div>
+          <div class="side rv">
+            <div>
+              <h3>Certifications</h3>
+              <ul class="plain">
+                <li>Introduction to TCP/IP, Yonsei University</li>
+                <li>Algorithms and Data Structures with Python, Skilvul</li>
+                <li>Introduction to Data Analytics, IBM</li>
+                <li>Introduction to Data Science with Python, DQLab</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Recognition and languages</h3>
+              <ul class="plain">
+                <li>Jawa Barat Future Leaders Scholarship, 2023</li>
+                <li>Indonesian, native</li>
+                <li>English, limited working proficiency</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="band contact">
+      <div class="wrap">
+        <header class="head center rv">
+          <p class="label">// contact</p>
+          <h2>Let's work together</h2>
+          <p>Open to frontend roles and projects. Email is the fastest way to reach me.</p>
+        </header>
+        <div class="term rv">
+          <div class="etab"><i></i><i></i><i></i><span>zsh</span></div>
+          <div class="term-body">
+            <p><span class="ps">$</span> whoami</p>
+            <p class="out">Fatiya Hanun Fadhila, frontend developer</p>
+            <p><span class="ps">$</span> contact --email</p>
+            <p class="out mail"><strong>hanuunfadhila@gmail.com</strong> <button type="button" id="copy" class="copy">Copy</button></p>
+            <p><span class="ps">$</span> <span class="caret"></span></p>
+          </div>
+        </div>
+        <ul class="links rv">
+          <li><a class="btn primary" data-link="email" href="#">Email me</a></li>
+          <li><a class="btn ghost" data-link="linkedin" href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a class="btn ghost" data-link="ieee" href="#" target="_blank" rel="noopener">IEEE Xplore</a></li>
+          <li><a class="btn ghost" data-link="github" href="#" target="_blank" rel="noopener">GitHub</a></li>
+          <li hidden><a class="btn ghost" data-link="cv" href="#" download>CV (PDF)</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap"><p>© <span id="year">2026</span> Fatiya Hanun Fadhila · built with HTML, CSS and a little JavaScript</p><a href="#home">Back to top ↑</a></div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
